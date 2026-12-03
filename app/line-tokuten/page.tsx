@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { LINE_BENEFITS } from "@/lib/line-benefits";
 
 export const metadata: Metadata = {
   title: "LINE登録者限定特典｜Bulltalk",
@@ -49,10 +50,10 @@ export default function LineTokutenPage() {
                     限定資料
                   </span>
                   <h2 className="text-navy font-bold text-lg leading-snug">
-                    『プロの投資先の選び方』ブック
+                    {LINE_BENEFITS[0].title}
                   </h2>
                   <p className="text-slate-600 text-xs mt-2 leading-relaxed">
-                    プロの投資先の選び方をまとめた全21ページPDFを無料公開。
+                    {LINE_BENEFITS[0].desc}
                   </p>
                 </div>
               </div>

@@ -1,14 +1,17 @@
+import { LINE_BENEFITS } from "@/lib/line-benefits";
+
 export default function LineCtaBanner() {
   return (
     <section className="brand-membership py-16 px-4" aria-label="Bull友のご案内">
       <div className="max-w-2xl mx-auto text-center">
 
         <p className="text-[#88672d] text-xs font-bold uppercase tracking-widest mb-4">
-          🔥 BULL友 MEMBERS ONLY
+          BULL友 MEMBERS ONLY
         </p>
-        <h2 className="text-2xl md:text-3xl font-bold text-navy mb-5">
+        <h2 className="text-2xl md:text-3xl font-bold text-navy mb-3">
           Bull友になる
         </h2>
+        <p className="text-sm sm:text-base text-slate-600 mb-5">株式投資に役立つ3つの無料特典</p>
 
         {/* 安心バッジ */}
         <div className="flex justify-center items-center gap-2 mb-8">
@@ -28,23 +31,7 @@ export default function LineCtaBanner() {
 
         {/* カード型メリット3点 */}
         <div className="flex flex-col gap-3 mb-8 text-left">
-          {[
-            {
-              num: "①",
-              title: "『プロの投資先の選び方』ブック",
-              desc: "プロの投資先の選び方をまとめた全21ページPDFを無料公開。",
-            },
-            {
-              num: "②",
-              title: "元大手信託銀行員への無料相談（1回）",
-              desc: "投資・資産形成・相続・不動産等の疑問を直接プロに相談できます。",
-            },
-            {
-              num: "③",
-              title: "LINE登録者限定の相場情報・マーケットコメント",
-              desc: "一般公開しないディープな相場情報をお届けします。",
-            },
-          ].map((item) => (
+          {LINE_BENEFITS.map((item) => (
             <div
               key={item.num}
               className="bg-light-navy border border-slate-200 rounded-2xl flex items-start gap-3 sm:gap-4 p-4 sm:p-5"

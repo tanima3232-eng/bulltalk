@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { LINE_BENEFITS } from "@/lib/line-benefits";
 
 export const metadata: Metadata = {
   title: "Bull友会員登録（無料）｜Bulltalk",
-  description: "LINEを友だち追加するだけで完全無料。毎日の日経225買い売り判断・限定相場情報・元信託銀行員への1回無料相談が受けられます。",
+  description: "LINEを友だち追加するだけで完全無料。『プロの投資先の選び方』PDF、Bulltalk 売買戦略ガイド、LINE限定マーケット情報の3つの無料特典をお届けします。",
 };
 
 export default function LinePage() {
@@ -15,11 +16,12 @@ export default function LinePage() {
         <section className="brand-hero brand-hero--standard py-16 px-4 text-white">
           <div className="max-w-2xl mx-auto text-center">
             <p className="text-gold text-xs font-bold uppercase tracking-widest mb-4">
-              🔥 BULL友 MEMBERS ONLY
+              BULL友 MEMBERS ONLY
             </p>
             <h1 className="text-3xl md:text-4xl font-bold leading-tight">
               Bull友になる
             </h1>
+            <p className="mt-4 text-sm sm:text-base text-white/80">株式投資に役立つ3つの無料特典</p>
           </div>
         </section>
 
@@ -43,11 +45,7 @@ export default function LinePage() {
 
             {/* メリット3点 */}
             <div className="flex flex-col gap-4 mb-10 text-left">
-              {[
-                { num: "①", title: "『プロの投資先の選び方』ブック", desc: "プロの投資先の選び方をまとめた全21ページPDFを無料公開。" },
-                { num: "②", title: "元大手信託銀行員への無料相談（1回）", desc: "投資・資産形成・相続・不動産等の疑問を直接プロに相談できます。" },
-                { num: "③", title: "LINE登録者限定の相場情報・マーケットコメント", desc: "一般公開しないディープな相場情報をお届けします。" },
-              ].map((item) => (
+              {LINE_BENEFITS.map((item) => (
                 <div
                   key={item.num}
                   className="bg-light-navy border border-slate-200 rounded-2xl flex items-start gap-3 sm:gap-4 p-4 sm:p-5"
@@ -76,7 +74,7 @@ export default function LinePage() {
               今すぐBull友になる
             </a>
 
-            <p className="text-slate-500 text-xs mt-5">完全無料</p>
+            <p className="text-slate-500 text-xs mt-5">LINE追加のみ・完全無料</p>
           </div>
         </section>
       </main>

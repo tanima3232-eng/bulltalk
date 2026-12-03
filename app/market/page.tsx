@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { getLatestVideos } from "@/lib/youtube";
 import { getAllMarketArticles } from "@/lib/market-japan";
+import { LINE_BENEFITS } from "@/lib/line-benefits";
 import Image from "next/image";
 
 export const revalidate = 900;
@@ -358,15 +359,15 @@ export default async function MarketPage() {
         >
           <div className="max-w-2xl mx-auto text-center" style={{position:"relative", zIndex:1}}>
             <p className="text-gold text-xs font-bold uppercase tracking-widest mb-4" style={{letterSpacing:"0.2em"}}>
-              🔥 BULL友 MEMBERS ONLY
+              BULL友 MEMBERS ONLY
             </p>
             <h2
               className="font-bold mb-4"
               style={{fontSize:"clamp(2rem,6vw,3.2rem)", lineHeight:1.15, color:"#FFFFFF"}}
             >
-              勝ちたい奴、<br />
-              <span style={{color:"#C9A84C"}}>俺</span>についてこい
+              Bull友になる
             </h2>
+            <p className="text-sm sm:text-base text-white/80 mb-6">株式投資に役立つ3つの無料特典</p>
             <div className="flex justify-center items-center gap-2 flex-wrap mb-10">
               <span className="text-sm" style={{color:"#4ADE80"}}>＼</span>
               <span
@@ -390,22 +391,9 @@ export default async function MarketPage() {
               <span className="text-sm" style={{color:"#4ADE80"}}>／</span>
             </div>
 
-            {/* 3つの特典 見出し */}
-            <div className="mb-6 text-center">
-              <p className="text-xs font-bold uppercase tracking-widest mb-2" style={{color:"#C9A84C", letterSpacing:"0.2em"}}>MEMBER BENEFITS</p>
-              <p className="text-white font-bold" style={{fontSize:"clamp(1.2rem,3vw,1.6rem)"}}>
-                <span style={{color:"#C9A84C"}}>3つ</span>のBull友特典
-              </p>
-              <div style={{width:"40px", height:"2px", background:"linear-gradient(90deg,#C9A84C,transparent)", margin:"10px auto 0"}} />
-            </div>
-
             {/* メリットカード */}
             <div className="flex flex-col gap-4 mb-10 text-left">
-              {[
-                { num: "①", title: "『プロの投資先の選び方』ブック", desc: "プロの投資先の選び方をまとめた全21ページPDFを無料公開。" },
-                { num: "②", title: "元大手信託銀行員への無料相談（1回）", desc: "投資・資産形成・相続・不動産等の疑問を直接プロに相談できます。" },
-                { num: "③", title: "LINE登録者限定の相場情報・マーケットコメント", desc: "一般公開しないディープな相場情報をお届けします。" },
-              ].map((item) => (
+              {LINE_BENEFITS.map((item) => (
                 <div
                   key={item.num}
                   className="brand-panel-dark flex items-start gap-4 p-5"
