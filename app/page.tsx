@@ -81,8 +81,8 @@ export default async function HomePage() {
               <Link href="/market" className="btn-red text-base px-8 py-4 rounded-xl">
                 今日の相場分析を見る
               </Link>
-              <Link href="/column" className="btn-blue text-base px-8 py-4 rounded-xl">
-                お金の知識を学ぶ
+              <Link href="/simulation" className="btn-blue text-base px-8 py-4 rounded-xl">
+                資産形成シミュレーション
               </Link>
             </div>
           </div>
