@@ -98,8 +98,13 @@ export default function SocialPage() {
           </div>
 
           <div className="space-y-6">
+            <section aria-labelledby="line-heading">
+              <SectionHeading id="line-heading" number="01">無料資料・学習コンテンツ</SectionHeading>
+              <LinkCard href="https://lin.ee/FmH7NXr" title="Bulltalk公式LINE" detail="投資先の選び方や売買戦略の考え方を解説した無料コンテンツをご覧いただけます。" cta="公式LINEを見る" icon={<Logo src="/images/social/line.png" />} external />
+            </section>
+
             <section aria-labelledby="videos-heading">
-              <SectionHeading id="videos-heading" number="01">SNSでマーケットを知る</SectionHeading>
+              <SectionHeading id="videos-heading" number="02">SNSでマーケットを知る</SectionHeading>
               <p className="mb-3 text-sm leading-relaxed text-slate-600">日本株・米国株に役立つ情報をタイムリーに発信</p>
               <LinkCard href="https://x.com/bulltalk_jp" title="X" icon={<Logo src="/images/social/x.png" />} external />
               <p className="mb-3 mt-5 text-sm leading-relaxed text-slate-600">毎日1分でプロの視点で相場を解説</p>
@@ -111,19 +116,13 @@ export default function SocialPage() {
             </section>
 
             <section aria-labelledby="reports-heading">
-              <SectionHeading id="reports-heading" number="02">分析を詳しく読む</SectionHeading>
+              <SectionHeading id="reports-heading" number="03">分析を詳しく読む</SectionHeading>
               <LinkCard href="https://note.com/bulltalk" title="note" detail="個別企業の株価分析レポートを無料公開" cta="noteで株価分析レポートを読む" icon={<span aria-hidden="true" className="flex h-12 w-12 items-center justify-center rounded-xl border border-slate-200 bg-white font-inter text-sm font-extrabold tracking-tighter text-black">note</span>} external />
             </section>
 
             <section aria-labelledby="simulation-heading">
-              <SectionHeading id="simulation-heading" number="03">自分の資産形成を考える</SectionHeading>
+              <SectionHeading id="simulation-heading" number="04">自分の資産形成を考える</SectionHeading>
               <LinkCard href="/simulation" title="資産形成シミュレーション" detail="毎月の積立額・期間・想定リターンから、将来の資産額を試算" cta="無料でシミュレーションする" icon={<Logo src="/profile.jpg" portrait />} />
-            </section>
-
-            <section aria-labelledby="line-heading">
-              <SectionHeading id="line-heading" number="04">無料資料・最新情報を受け取る</SectionHeading>
-              <p className="mb-3 text-sm leading-relaxed text-slate-600">資産形成に役立つ無料資料や最新情報を配信</p>
-              <LinkCard href="https://lin.ee/FmH7NXr" title="LINE公式アカウントを見る" icon={<Logo src="/images/social/line.png" />} external />
             </section>
 
             <section aria-labelledby="website-heading">
